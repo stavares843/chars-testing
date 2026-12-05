@@ -4,7 +4,7 @@
 
 You can test with them in two ways:
 
-- **By hand, with the test page.** Open https://stavares843.github.io/chars-testing/chars-testing.html, copy a case and paste it into your app (for example as a name, a message, a search or a file name). Then check that your app shows what the Expected line under the case says. The code points under each sample show the characters you can't see.
+- **By hand, with the test page.** Open https://stavares843.github.io/chars-testing/chars-testing.html, copy a case and paste it into your app (for example as a name, a message, a search or a file name). Then check that your app shows what the Expected line under the case says.
 - **Automatically, with the Claude Code plugin.** Install it (below) and Claude runs every case through your project's code for you, then reports what fails and how to fix it.
 
 ## Claude Code plugin
