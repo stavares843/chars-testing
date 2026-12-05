@@ -37,7 +37,7 @@ A case fails if any of these is true:
 - **Wrong length:** a user-facing character counter or limit counts UTF-16 units or bytes where the UI says "characters" (for example the family emoji counts as 11).
 - **Normalization:** the two forms of é in the combining case are treated as different by a uniqueness check, search or compare.
 - **Case mapping:** case-insensitive compare uses lower or upper casing instead of case folding, or applies locale rules globally (Turkish İ).
-- **Identifiers accept invisible or bidi characters:** usernames, display names, slugs or file names accept U+200B to U+200D, U+FEFF, U+202A to U+202E, U+2066 to U+2069, or control characters. Mixed-script look-alikes being accepted is a warning unless the field is security-sensitive (login names, domains, payees).
+- **Identifiers accept invisible or bidi characters:** usernames, slugs or file names accept U+200B to U+200D, U+FEFF, U+202A to U+202E, U+2066 to U+2069, or control characters. Display names and free text are different: U+200D (zero width joiner) is part of many emoji and U+200C (zero width non-joiner) is needed in Persian and several Indic scripts, so there only bidi controls, U+200B, U+FEFF and control characters are a problem. Mixed-script look-alikes being accepted is a warning unless the field is security-sensitive (login names, domains, payees).
 - **Display:** user text is shown without `dir="auto"` or `<bdi>` where it sits inside other text, containers lack `overflow-wrap: anywhere` (the long word overflows), or combining marks can spill over other content.
 - **Storage:** a MySQL `utf8` (utf8mb3) column truncates or rejects emoji and characters outside the BMP, or PostgreSQL rejects U+0000 with an unhandled error.
 
