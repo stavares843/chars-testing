@@ -1,0 +1,17 @@
+{
+  "name": "chars-testing",
+  "description": "Unicode and international text tests for Claude Code.",
+  "owner": {
+    "name": "Sara Tavares",
+    "url": "https://github.com/stavares843"
+  },
+  "plugins": [
+    {
+      "name": "unicode-text-test",
+      "description": "Runs Unicode text cases (world scripts, right-to-left, emoji, length, invisible and look-alike characters) through your app's real text handling and reports what breaks.",
+      "source": "./",
+      "category": "testing",
+      "homepage": "https://stavares843.github.io/chars-testing/chars-testing.html"
+    }
+  ]
+}

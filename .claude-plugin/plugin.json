@@ -1,0 +1,20 @@
+{
+  "name": "unicode-text-test",
+  "version": "0.1.0",
+  "description": "Runs Unicode text cases (world scripts, right-to-left, emoji, length, invisible and look-alike characters) through your app's real text handling and reports what breaks.",
+  "author": {
+    "name": "Sara Tavares",
+    "url": "https://github.com/stavares843"
+  },
+  "homepage": "https://stavares843.github.io/chars-testing/chars-testing.html",
+  "repository": "https://github.com/stavares843/chars-testing",
+  "license": "MIT",
+  "keywords": [
+    "unicode",
+    "i18n",
+    "rtl",
+    "emoji",
+    "validation",
+    "testing"
+  ]
+}
