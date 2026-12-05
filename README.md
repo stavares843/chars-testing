@@ -2,10 +2,10 @@
 
 37 text test cases for checking how an app handles international and tricky text: many writing systems, right-to-left text, emoji, characters that break length limits, and invisible or look-alike characters. Each case says what correct handling looks like.
 
-There are two ways to use them:
+You can test with them in two ways:
 
-- **The test page** (https://stavares843.github.io/chars-testing/chars-testing.html). Pick a case, copy it and use it in your app, for example as a name, a message, a search or a file name. Then check that what your app does matches the Expected line under that case. The code points under each sample show the characters you can't see.
-- **The Claude Code plugin.** Claude runs every case through your project's real text-handling code and reports what breaks, with the fix.
+- **By hand, with the test page.** Open https://stavares843.github.io/chars-testing/chars-testing.html, copy a case and paste it into your app (for example as a name, a message, a search or a file name). Then check that your app shows what the Expected line under the case says. The code points under each sample show the characters you can't see.
+- **Automatically, with the Claude Code plugin.** Install it (below) and Claude runs every case through your project's code for you, then reports what fails and how to fix it.
 
 ## Claude Code plugin
 
