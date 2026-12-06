@@ -20,6 +20,10 @@ You can test with them in two ways:
 
 Run `/text-test`, or ask something like "does our signup handle emoji and RTL names?". To test one part of the app, pass it: `/text-test src/profile`.
 
+<p align="center">
+  <img width="720" alt="Example run of /text-test on a sample app: Claude finds the validators, truncation and database schema, runs the Unicode cases and reports broken emoji truncation, zero-width characters in usernames and normalization bugs with the fixes" src="docs/text-test.gif"/>
+</p>
+
 ### What it does
 
 1. Finds the code that handles user text: validation and length limits, normalization, truncation, slugs, search and uniqueness checks, storage, and the components that display it.
